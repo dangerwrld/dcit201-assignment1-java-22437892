@@ -1,5 +1,5 @@
 // Patrick Tetteh - 22437892 - Question 3
-public class Main {
+public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
             new Employee("Ama Serwaa", "E001", 4500.0),
